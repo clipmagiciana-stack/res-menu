@@ -1,37 +1,17 @@
-# Lagon — WebAR Restaurant Menu
+# Lagon Island Kitchen
+The lagon-studio branch serves the customer menu. The lagon-admin branch contains the separate owner editor. Both use a single local copy of public/menu.json. No order processing or staff services.
 
-Responsive restaurant menu prototype built with React, Vite, Tailwind CSS and Google model-viewer.
+## Run with Node.js 22.12 or later
+Clone both branches into sibling folders. No dependency installation is needed to use the prebuilt files.
 
-## Run locally
+    git clone --single-branch -b lagon-studio https://github.com/clipmagiciana-stack/res-menu.git lagon-studio
+    git clone --single-branch -b lagon-admin https://github.com/clipmagiciana-stack/res-menu.git lagon-admin
 
-Install Node.js, then run in this folder:
+In one terminal open the lagon-studio folder and run node server.mjs. In another open lagon-admin and run node server.mjs. If the folders have different names, pass the full path of the menu public folder as the first argument to the admin server.
 
-```sh
-npm install
-npm run dev
-```
+* Customer http://127.0.0.1:8080/
+* Editor http://127.0.0.1:8081/
 
-## Production build
+Changes are saved on disk. Allow 15 seconds for refresh. This does not commit or deploy edits to GitHub. Back up public/ and verify prices, translations and allergen details before service. Removing photos leaves the files on disk. Keep the password-free editor local. Only deploy guest files over HTTPS for QR and AR use. Never publish the editor or expose its write API.
 
-```sh
-npm run build
-```
-
-Deploy the resulting `dist` folder to a static website host. Uploading this source repository to GitHub alone does not deploy the website.
-
-## Included
-
-- 58 dishes with prototype prices between MUR 500 and MUR 700
-- 82 optimized food photos and 12 supplied GLB models
-- Six languages, light/dark themes, filters, photo drawers and cart
-- Waiter-facing order summary; orders are not sent to a backend
-
-Native AR needs a compatible mobile device and HTTPS. Physical model scale and native AR should be verified on the target phones.
-
-## Upload to GitHub
-
-Upload the contents of this folder, including `src` and `public`. Keep their folder structure intact. Do not upload the ZIP itself as your application source.
-
-If uploading through GitHub's website, upload root files first, then `src`, then `public`. All assets are inside `public/assets`.
-
-Menu data is in `src/data.js` and `src/extra-data.js`. This is demonstration content, not a live restaurant ordering service.
+To rebuild the guest bundle after changes run npm ci and npm run build in lagon-studio.

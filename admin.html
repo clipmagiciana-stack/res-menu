@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><meta name="robots" content="noindex,nofollow" /><title>
+    Lagon • Menu studio
+  </title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: auto;
+      background: #f6f6ef;
+      color: #113d38;
+      font: 16px system-ui;
+      max-width: 1060px;
+      padding: 0 5% 60px;
+    }
+    header,
+    .bar,
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    header {
+      padding: 22px 0;
+      border-bottom: 1px solid #cad6ce;
+      margin-bottom: 30px;
+    }
+    b {
+      font: bold 32px Georgia;
+      letter-spacing: -2px;
+    }
+    em {
+      color: #eb8054;
+    }
+    small {
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      font-weight: 700;
+    }
+    h1 {
+      font: normal clamp(34px, 5vw, 54px) Georgia;
+      margin: 10px 0 22px;
+      letter-spacing: -1.4px;
+    }
+    a,
+    button {
+      color: inherit;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    button,
+    .action {
+      background: #116d60;
+      color: white;
+      border: 0;
+      border-radius: 28px;
+      padding: 13px 19px;
+      font: 600 15px system-ui;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px 16px;
+    }
+    .tile,
+    .row,
+    form {
+      background: white;
+      border-radius: 19px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px #122e2310;
+    }
+    .tile img {
+      width: 100%;
+      aspect-ratio: 1.45;
+      object-fit: cover;
+    }
+    .tile div {
+      padding: 12px 15px 17px;
+    }
+    .tile strong {
+      display: block;
+      font: 22px Georgia;
+      margin-bottom: 5px;
+    }
+    .tile span,
+    .row span,
+    p {
+      font-size: 14px;
+      color: #607570;
+    }
+    .tile:hover,
+    .row:hover {
+      outline: 2px solid #167768;
+    }
+    .row {
+      padding: 12px;
+      margin: 12px 0;
+    }
+    .row img {
+      width: 82px;
+      height: 82px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+    .row div {
+      flex: 1;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    .row span {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      margin-top: 4px;
+    }
+    .row aside {
+      text-align: right;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    form {
+      padding: 20px;
+      max-width: 700px;
+      margin: auto;
+    }
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid #c7d6d0;
+      font: 16px system-ui;
+      background: #fcfdfa;
+      color: inherit;
+      margin: 6px 0 15px;
+    }
+    textarea {
+      height: 90px;
+    }
+    label,
+    summary {
+      font-weight: 600;
+      font-size: 14px;
+    }
+    input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      vertical-align: middle;
+      margin: 8px;
+    }
+    figure {
+      margin: 0;
+      display: inline-grid;
+      width: 30%;
+      margin-right: 3%;
+    }
+    figure img {
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+    figure button,
+    .danger {
+      background: none;
+      color: #ae4229;
+      padding: 9px;
+    }
+    summary {
+      padding: 16px 0;
+      cursor: pointer;
+    }
+    .bar {
+      flex-wrap: wrap;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid #dae1da;
+      margin: 20px 0;
+    }
+    footer {
+      position: sticky;
+      bottom: 0;
+      background: white;
+      padding: 14px 0;
+    }
+    @media (max-width: 700px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+      .tile strong {
+        font-size: 19px;
+      }
+      .tile img {
+        aspect-ratio: 1.12;
+      }
+      .row img {
+        width: 62px;
+        height: 68px;
+      }
+      .row {
+        gap: 8px;
+      }
+      .row strong {
+        font-size: 14px;
+      }
+      form {
+        padding: 14px;
+      }
+    }
+  </style>
+  <header>
+    <a href="#"
+      ><b>lagon<em>✳</em></b></a
+    ><small>MENU STUDIO</small>
+  </header>
+  <main>Loading menu…</main>
+  <script>
+    const demo = window.snapshot,
+      root = document.querySelector("main");
+    let menu, version, categories, languages, labels;
+    const esc = (s) =>
+      String(s ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll('"', "&quot;");
+    const pic = (p) =>
+      '<img alt="" src="' +
+      esc(demo ? demo.images[p] : encodeURIComponent(p)) +
+      '">';
+    const list = (c) => menu.filter((d) => d.category === c);
+    async function init() {
+      let r = demo ? null : await fetch("menu.json");
+      version = r?.headers.get("etag");
+      menu = demo ? demo.menu : await r.json();
+      ({ categories, languages, labels } =
+        demo || (await (await fetch("labels.json")).json()));
+      render();
+    }
+    async function save(next, c) {
+      if (demo) {
+        menu = next;
+      } else {
+        let r = await fetch("menu.json", {
+          method: "POST",
+          headers: { "X-Edit": "1", "If-Match": version },
+          body: JSON.stringify(next),
+        });
+        if (!r.ok)
+          throw Error(
+            r.status === 409
+              ? "Menu changed elsewhere. Reload before editing."
+              : "Could not save changes.",
+          );
+        version = await r.text();
+        menu = next;
+      }
+      location.hash = c;
+      render();
+    }
+    async function upload(f) {
+      let ext = f.name.split(".").pop().toLowerCase().replace("jpeg", "jpg");
+      if (demo) {
+        let k = crypto.randomUUID();
+        demo.images[k] = URL.createObjectURL(f);
+        return k;
+      }
+      let r = await fetch("upload." + ext, {
+        method: "POST",
+        headers: { "X-Edit": "1" },
+        body: f,
+      });
+      if (!r.ok) throw Error("Use JPG, PNG, WebP or GLB under 32 MB.");
+      return r.text();
+    }
+    function render() {
+      scrollTo(0, 0);
+      let [c, id] = location.hash.slice(1).split("/"),
+        i = categories.indexOf(c);
+      if (i < 0) {
+        root.innerHTML =
+          "<small>ISLAND KITCHEN · " +
+          menu.length +
+          " DISHES</small><h1>Menu collections</h1>" +
+          (demo
+            ? "<p>Interactive preview · Edits last until you reload.</p>"
+            : "") +
+          '<div class="grid">' +
+          categories
+            .map((k, j) => {
+              let a = list(k);
+              return (
+                '<a class="tile" href="#' +
+                k +
+                '">' +
+                (a.length ? pic(a[0].photos[0]) : "<div>＋</div>") +
+                "<div><strong>" +
+                labels[j] +
+                "</strong><span>" +
+                a.length +
+                " dishes &nbsp; ↗</span></div></a>"
+              );
+            })
+            .join("") +
+          "</div>";
+        return;
+      }
+      if (!id) {
+        root.innerHTML =
+          '<div class="bar"><a href="#">← Collections</a><a class="action" href="#' +
+          c +
+          '/new">＋ Add dish</a></div><h1>' +
+          labels[i] +
+          "</h1>" +
+          list(c)
+            .map(
+              (d) =>
+                '<a class="row" href="#' +
+                c +
+                "/" +
+                d.id +
+                '">' +
+                pic(d.photos[0]) +
+                "<div><strong>" +
+                esc(d.names[0]) +
+                "</strong><span>" +
+                esc(d.descriptions[0]) +
+                "</span></div><aside>Rs " +
+                d.price +
+                "<span>" +
+                (d.hidden ? "Hidden" : "Edit ›") +
+                "</span></aside></a>",
+            )
+            .join("");
+        return;
+      }
+      let existing = menu.find((d) => String(d.id) === id && d.category === c);
+      if (!existing && id !== "new") {
+        location.hash = c;
+        return;
+      }
+      let d = structuredClone(
+        existing || {
+          id: Math.max(-1, ...menu.map((x) => x.id)) + 1,
+          names: [],
+          descriptions: [],
+          photos: [],
+          category: c,
+        },
+      );
+      let field = (key, title, value, type = "text", opts = "") =>
+        "<label>" +
+        title +
+        '<input name="' +
+        key +
+        '" type="' +
+        type +
+        '" value="' +
+        esc(value) +
+        '" ' +
+        opts +
+        "></label>";
+      let translation = (j) =>
+        field("n" + j, "Dish name", d.names[j], "text", j ? "" : "required") +
+        '<label>Description<textarea name="d' +
+        j +
+        '">' +
+        esc(d.descriptions[j]) +
+        "</textarea></label>";
+      root.innerHTML =
+        '<a href="#' +
+        c +
+        '">← ' +
+        labels[i] +
+        "</a><h1>" +
+        (existing ? "Edit dish" : "New dish") +
+        '</h1><form><div id="photos"></div>' +
+        field(
+          "images",
+          "Add photos · First photo is the cover",
+          "",
+          "file",
+          'multiple accept="image/jpeg,image/webp,image/png"',
+        ) +
+        translation(0) +
+        field(
+          "price",
+          "Price (MUR)",
+          d.price,
+          "number",
+          'required min="0" step=".01"',
+        ) +
+        field("portion", "Portion", d.portion, "text", "required") +
+        '<label>Course<select name="category">' +
+        categories
+          .map(
+            (k, j) =>
+              '<option value="' +
+              k +
+              '" ' +
+              (k === c ? "selected" : "") +
+              ">" +
+              labels[j] +
+              "</option>",
+          )
+          .join("") +
+        "</select></label>" +
+        field("allergens", "Allergen notes", d.allergens) +
+        Object.entries({
+          veg: "Vegetarian",
+          vegan: "Vegan",
+          noAllium: "No onion or garlic",
+          signature: "Signature",
+          alcohol: "Contains alcohol",
+          hidden: "Hide from menu",
+        })
+          .map(
+            ([k, l]) =>
+              '<label><input type="checkbox" name="' +
+              k +
+              '" ' +
+              (d[k] ? "checked" : "") +
+              ">" +
+              l +
+              " </label>",
+          )
+          .join("") +
+        "<hr>" +
+        field(
+          "modelFile",
+          d.model ? "Replace 3D model" : "Add 3D model",
+          "",
+          "file",
+          'accept=".glb"',
+        ) +
+        (d.model
+          ? '<label><input type="checkbox" name="removeModel">Remove 3D model</label>'
+          : "") +
+        "<details><summary>Translations · 5 languages</summary>" +
+        languages
+          .slice(1)
+          .map((l, j) => "<h3>" + l + "</h3>" + translation(j + 1))
+          .join("") +
+        '</details><footer class="bar"><button>Save changes</button>' +
+        (existing
+          ? '<button type="button" class="danger">Delete dish</button>'
+          : "") +
+        "</footer></form>";
+      let form = root.querySelector("form");
+      function photos() {
+        form.querySelector("#photos").innerHTML = d.photos
+          .map(
+            (p, j) =>
+              "<figure>" +
+              pic(p) +
+              '<button type="button" data-index="' +
+              j +
+              '">Remove</button></figure>',
+          )
+          .join("");
+        form.querySelectorAll("figure button").forEach(
+          (b) =>
+            (b.onclick = () => {
+              d.photos.splice(+b.dataset.index, 1);
+              photos();
+            }),
+        );
+      }
+      photos();
+      if (existing)
+        form.querySelector(".danger").onclick = () => {
+          if (confirm("Delete " + d.names[0] + "?"))
+            save(
+              menu.filter((x) => x.id !== d.id),
+              c,
+            ).catch(alert);
+        };
+      form.onsubmit = async (e) => {
+        e.preventDefault();
+        let f = new FormData(form),
+          btn = e.submitter;
+        btn.disabled = true;
+        try {
+          for (let key of [
+            "veg",
+            "vegan",
+            "noAllium",
+            "signature",
+            "alcohol",
+            "hidden",
+          ])
+            d[key] = f.has(key);
+          if (d.vegan) d.veg = true;
+          d.names = languages.map((_, j) => f.get("n" + j).trim());
+          d.descriptions = languages.map((_, j) => f.get("d" + j).trim());
+          d.name = d.names[0];
+          if (!d.name) throw Error("Enter a name.");
+          d.category = f.get("category");
+          d.price = Number(f.get("price"));
+          d.portion = f.get("portion");
+          d.allergens = f.get("allergens");
+          for (let file of f.getAll("images"))
+            if (file.size) d.photos.push(await upload(file));
+          if (!d.photos.length) throw Error("Add a dish photo.");
+          if (f.has("removeModel")) d.model = null;
+          if (f.get("modelFile").size)
+            d.model = await upload(f.get("modelFile"));
+          await save(
+            existing ? menu.map((x) => (x.id === d.id ? d : x)) : [...menu, d],
+            d.category,
+          );
+        } catch (err) {
+          alert(err.message);
+        } finally {
+          btn.disabled = false;
+        }
+      };
+    }
+    onhashchange = render;
+    init();
+  </script>
+</html>
