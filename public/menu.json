@@ -1,0 +1,1882 @@
+[
+  {
+    "id": 0,
+    "name": "Gâteau Piment",
+    "category": "starters",
+    "price": 525,
+    "portion": "6 pcs",
+    "veg": true,
+    "vegan": true,
+    "noAllium": false,
+    "names": [
+      "Gâteau Piment",
+      "मसालेदार मटर के पकौड़े",
+      "Beignets de pois épicés",
+      "Buñuelos de guisantes",
+      "Würzige Erbsenbällchen",
+      "香辣豌豆丸"
+    ],
+    "descriptions": [
+      "Split-pea fritters with fresh herbs and a chilli kick.",
+      "ताज़ी जड़ी-बूटियों और मिर्च के साथ मटर के पकौड़े।",
+      "Beignets de pois aux herbes fraîches et au piment.",
+      "Buñuelos de guisantes con hierbas frescas y chile.",
+      "Erbsenbällchen mit frischen Kräutern und Chili.",
+      "豌豆炸丸搭配新鲜香草与辣椒。"
+    ],
+    "model": "Gâteau Piment.glb",
+    "photos": [
+      "Gâteau Piment.webp",
+      "Gâteau Piment 2.webp",
+      "Gâteau Piment 3.webp"
+    ],
+    "signature": true,
+    "alcohol": false
+  },
+  {
+    "id": 1,
+    "name": "Boulettes Dim Sum",
+    "category": "starters",
+    "price": 570,
+    "portion": "6 pcs",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "names": [
+      "Boulettes Dim Sum",
+      "स्टीम्ड डिम सम",
+      "Boulettes vapeur",
+      "Dumplings al vapor",
+      "Gedämpfte Teigtaschen",
+      "清蒸点心"
+    ],
+    "descriptions": [
+      "Steamed dumplings with a delicate savoury filling.",
+      "स्वादिष्ट भरावन वाले भाप में पके डम्पलिंग।",
+      "Boulettes vapeur à la farce délicatement savoureuse.",
+      "Dumplings al vapor con un delicado relleno salado.",
+      "Gedämpfte Teigtaschen mit herzhafter Füllung.",
+      "清蒸饺子，内馅鲜美细腻。"
+    ],
+    "model": "Boulettes Dim Sum.glb",
+    "photos": [
+      "Boulettes Dim Sum.webp",
+      "Boulettes Dim Sum 2.webp",
+      "Boulettes Dim Sum 3.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 2,
+    "name": "Seafood Gratin",
+    "category": "starters",
+    "price": 650,
+    "portion": "250g",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "names": [
+      "Seafood Gratin",
+      "सीफूड ग्रैटिन",
+      "Gratin de fruits de mer",
+      "Gratinado de mariscos",
+      "Meeresfrüchte-Gratin",
+      "奶油焗海鲜"
+    ],
+    "descriptions": [
+      "Tender seafood baked under a golden, creamy crust.",
+      "सुनहरी मलाईदार परत में बेक किया गया सीफूड।",
+      "Fruits de mer sous une croûte dorée et crémeuse.",
+      "Mariscos horneados bajo una costra dorada y cremosa.",
+      "Zarte Meeresfrüchte unter einer goldenen Sahnekruste.",
+      "鲜嫩海鲜覆盖金黄奶油焗层。"
+    ],
+    "model": "Seafood Gratin.glb",
+    "photos": [
+      "Seafood Gratin.webp",
+      "Seafood Gratin 2.webp",
+      "Seafood Gratin 3.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 3,
+    "name": "Bol Renversé",
+    "category": "mains",
+    "price": 625,
+    "portion": "450g",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "names": [
+      "Bol Renversé",
+      "चिकन राइस बाउल",
+      "Bol renversé au poulet",
+      "Bol de arroz con pollo",
+      "Reisschale mit Hähnchen",
+      "鸡肉倒扣饭"
+    ],
+    "descriptions": [
+      "Fragrant rice, chicken and vegetables crowned with an egg.",
+      "सुगंधित चावल, चिकन, सब्ज़ियाँ और अंडा।",
+      "Riz parfumé, poulet et légumes, surmontés d’un œuf.",
+      "Arroz aromático, pollo y verduras coronados con huevo.",
+      "Duftender Reis, Hähnchen und Gemüse mit Ei.",
+      "香米搭配鸡肉、蔬菜和鸡蛋。"
+    ],
+    "model": "Bol Renversé.glb",
+    "photos": [
+      "Bol Renversé.webp",
+      "Bol Renversé 2.webp",
+      "Bol Renversé 3.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 4,
+    "name": "Cari Ourite",
+    "category": "mains",
+    "price": 690,
+    "portion": "350g",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "names": [
+      "Cari Ourite",
+      "ऑक्टोपस करी",
+      "Curry de poulpe",
+      "Curry de pulpo",
+      "Oktopus-Curry",
+      "章鱼咖喱"
+    ],
+    "descriptions": [
+      "Slow-cooked octopus in a fragrant island curry.",
+      "द्वीप के मसालों में धीमी आँच पर पका ऑक्टोपस।",
+      "Poulpe mijoté dans un curry parfumé des îles.",
+      "Pulpo cocinado lentamente en curry de la isla.",
+      "Langsam gegarter Oktopus in aromatischem Inselcurry.",
+      "以海岛咖喱香料慢炖章鱼。"
+    ],
+    "model": "Cari Ourite.glb",
+    "photos": [
+      "Cari Ourite.webp",
+      "Cari Ourite 2.webp",
+      "Cari Ourite 3.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 5,
+    "name": "Mauritian Chicken Biryani",
+    "category": "mains",
+    "price": 670,
+    "portion": "550g",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "names": [
+      "Mauritian Chicken Biryani",
+      "मॉरीशस चिकन बिरयानी",
+      "Biryani de poulet mauricien",
+      "Biryani de pollo mauriciano",
+      "Mauritisches Hähnchen-Biryani",
+      "毛里求斯鸡肉香饭"
+    ],
+    "descriptions": [
+      "Layers of spiced chicken and aromatic basmati rice.",
+      "मसालेदार चिकन और सुगंधित बासमती चावल।",
+      "Poulet épicé et riz basmati aromatique en couches.",
+      "Capas de pollo especiado y arroz basmati aromático.",
+      "Würziges Hähnchen mit aromatischem Basmatireis.",
+      "香料鸡肉与芳香印度香米层层相叠。"
+    ],
+    "model": "Mauritian Chicken Biryani .glb",
+    "photos": [
+      "Mauritian Chicken Biryani.webp",
+      "Mauritian Chicken Biryani 2.webp",
+      "Mauritian Chicken Biryani 3.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 6,
+    "name": "Poudine Maïs",
+    "category": "desserts",
+    "price": 510,
+    "portion": "180g",
+    "veg": true,
+    "vegan": false,
+    "noAllium": true,
+    "names": [
+      "Poudine Maïs",
+      "मकई पुडिंग",
+      "Pudding de maïs",
+      "Pudin de maíz",
+      "Maispudding",
+      "玉米布丁"
+    ],
+    "descriptions": [
+      "Soft cornmeal pudding with coconut and vanilla.",
+      "नारियल और वनीला के साथ नरम मकई पुडिंग।",
+      "Pudding de semoule de maïs à la noix de coco et vanille.",
+      "Pudin suave de maíz con coco y vainilla.",
+      "Weicher Maispudding mit Kokos und Vanille.",
+      "柔软玉米布丁，带有椰子与香草风味。"
+    ],
+    "model": "Poudine Maïs.glb",
+    "photos": [
+      "Poudine Maïs.webp",
+      "Poudine Maïs 2.webp",
+      "Poudine Maïs 3.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 7,
+    "name": "Bananes Flambées",
+    "category": "desserts",
+    "price": 550,
+    "portion": "200g",
+    "veg": true,
+    "vegan": false,
+    "noAllium": true,
+    "names": [
+      "Bananes Flambées",
+      "फ्लैम्बे केले",
+      "Bananes flambées",
+      "Plátanos flambeados",
+      "Flambierte Bananen",
+      "火焰香蕉"
+    ],
+    "descriptions": [
+      "Caramelised bananas with a warm rum sauce.",
+      "गर्म रम सॉस के साथ कैरमेल केले।",
+      "Bananes caramélisées, sauce chaude au rhum.",
+      "Plátanos caramelizados con salsa caliente de ron.",
+      "Karamellisierte Bananen mit warmer Rumsauce.",
+      "焦糖香蕉搭配温热朗姆酒酱。"
+    ],
+    "model": "Bananes Flambées.glb",
+    "photos": [
+      "Bananes Flambées.webp",
+      "Bananes Flambées 2.webp",
+      "Bananes Flambées 3.webp"
+    ],
+    "signature": false,
+    "alcohol": true
+  },
+  {
+    "id": 8,
+    "name": "Napolitaine",
+    "category": "desserts",
+    "price": 500,
+    "portion": "2 pcs",
+    "veg": true,
+    "vegan": false,
+    "noAllium": true,
+    "names": [
+      "Napolitaine",
+      "जैम बिस्कुट",
+      "Biscuits napolitains",
+      "Galletas con mermelada",
+      "Marmeladenkekse",
+      "果酱酥饼"
+    ],
+    "descriptions": [
+      "Buttery shortbread with jam and delicate pink icing.",
+      "जैम और गुलाबी आइसिंग वाले मक्खन बिस्कुट।",
+      "Sablés au beurre, confiture et glaçage rose.",
+      "Galletas de mantequilla con mermelada y glaseado rosa.",
+      "Butterkekse mit Marmelade und rosa Glasur.",
+      "黄油酥饼夹果酱，覆粉红糖霜。"
+    ],
+    "model": "Napolitaine.glb",
+    "photos": [
+      "Napolitaine.webp",
+      "Napolitaine 2.webp",
+      "Napolitaine 3.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 9,
+    "name": "Alouda Milkshake",
+    "category": "drinks",
+    "price": 535,
+    "portion": "300ml",
+    "veg": true,
+    "vegan": false,
+    "noAllium": true,
+    "names": [
+      "Alouda Milkshake",
+      "अलूदा मिल्कशेक",
+      "Milkshake alouda",
+      "Batido alouda",
+      "Alouda-Milchshake",
+      "阿卢达奶昔"
+    ],
+    "descriptions": [
+      "Chilled milk with basil seeds and a vanilla finish.",
+      "तुलसी के बीज और वनीला वाला ठंडा दूध।",
+      "Lait frais aux graines de basilic et à la vanille.",
+      "Leche fría con semillas de albahaca y vainilla.",
+      "Kalte Milch mit Basilikumsamen und Vanille.",
+      "冰牛奶搭配罗勒籽与香草。"
+    ],
+    "model": "Alouda Milkshake.glb",
+    "photos": [
+      "Alouda Milkshake.webp",
+      "Alouda Milkshake 2.webp",
+      "Alouda Milkshake 3.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 10,
+    "name": "Bois Chéri Vanilla Tea",
+    "category": "drinks",
+    "price": 520,
+    "portion": "250ml",
+    "veg": true,
+    "vegan": true,
+    "noAllium": true,
+    "names": [
+      "Bois Chéri Vanilla Tea",
+      "वनीला चाय",
+      "Thé vanille de Bois Chéri",
+      "Té de vainilla",
+      "Bois-Chéri-Vanilletee",
+      "香草红茶"
+    ],
+    "descriptions": [
+      "Locally grown black tea scented with soft vanilla.",
+      "वनीला की खुशबू वाली स्थानीय काली चाय।",
+      "Thé noir local délicatement parfumé à la vanille.",
+      "Té negro local con un suave aroma de vainilla.",
+      "Lokaler Schwarztee mit sanfter Vanillenote.",
+      "本地红茶，散发柔和香草香气。"
+    ],
+    "model": "Bois Chéri Vanilla Tea.glb",
+    "photos": [
+      "Bois Chéri Vanilla Tea.webp",
+      "Bois Chéri Vanilla Tea 2.webp",
+      "Bois Chéri Vanilla Tea 3.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 11,
+    "name": "Rhum Arrangé",
+    "category": "drinks",
+    "price": 700,
+    "portion": "60ml",
+    "veg": true,
+    "vegan": true,
+    "noAllium": true,
+    "names": [
+      "Rhum Arrangé",
+      "फलों वाला रम",
+      "Rhum arrangé",
+      "Ron infusionado",
+      "Aromatisierter Rum",
+      "水果香料朗姆酒"
+    ],
+    "descriptions": [
+      "Mauritian rum infused with tropical fruit and spices.",
+      "उष्णकटिबंधीय फलों और मसालों वाला मॉरीशस रम।",
+      "Rhum mauricien infusé aux fruits tropicaux et épices.",
+      "Ron mauriciano con frutas tropicales y especias.",
+      "Mauritischer Rum mit tropischen Früchten und Gewürzen.",
+      "毛里求斯朗姆酒浸泡热带水果与香料。"
+    ],
+    "model": "Rhum Arrang.glb",
+    "photos": [
+      "Rhum Arrangé.webp",
+      "Rhum Arrangé 2.webp",
+      "Rhum Arrangé 3.webp"
+    ],
+    "signature": false,
+    "alcohol": true
+  },
+  {
+    "id": 12,
+    "name": "Charred Lobster with Saffron Rice",
+    "names": [
+      "Grilled lobster",
+      "ग्रिल्ड लॉबस्टर",
+      "Homard grillé",
+      "Langosta a la parrilla",
+      "Gegrillter Hummer",
+      "烤龙虾"
+    ],
+    "descriptions": [
+      "A generous plate, with vegetables and a delicious house accompaniment.",
+      "सब्ज़ियों और स्वादिष्ट साइड के साथ भरपूर भोजन।",
+      "Une assiette généreuse, légumes et accompagnement maison.",
+      "Un plato generoso con verduras y guarnición de la casa.",
+      "Ein großzügiger Teller mit Gemüse und Hausbeilage.",
+      "丰盛主菜搭配蔬菜与特色配菜。"
+    ],
+    "price": 525,
+    "portion": "350g",
+    "category": "mains",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Charred Lobster with Saffron Rice.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 13,
+    "name": "Cinematic Golden Curry Platter",
+    "names": [
+      "Golden curry",
+      "गोल्डन करी",
+      "Curry doré",
+      "Curry dorado",
+      "Goldenes Curry",
+      "金黄咖喱"
+    ],
+    "descriptions": [
+      "Slow-cooked island spices, served with fragrant rice.",
+      "धीमी आँच पर पके द्वीप के मसाले, चावल के साथ।",
+      "Épices des îles mijotées, servies avec du riz parfumé.",
+      "Especias isleñas a fuego lento con arroz aromático.",
+      "Langsam gegarte Inselgewürze mit duftendem Reis.",
+      "海岛香料慢炖，搭配芳香米饭。"
+    ],
+    "price": 560,
+    "portion": "350g",
+    "category": "creole",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Cinematic Golden Curry Platter.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 14,
+    "name": "Cinematic Vegetarian Curry Platter",
+    "names": [
+      "Vegetable curry",
+      "सब्ज़ी करी",
+      "Curry de légumes",
+      "Curry de verduras",
+      "Gemüsecurry",
+      "蔬菜咖喱"
+    ],
+    "descriptions": [
+      "Slow-cooked island spices, served with fragrant rice.",
+      "धीमी आँच पर पके द्वीप के मसाले, चावल के साथ।",
+      "Épices des îles mijotées, servies avec du riz parfumé.",
+      "Especias isleñas a fuego lento con arroz aromático.",
+      "Langsam gegarte Inselgewürze mit duftendem Reis.",
+      "海岛香料慢炖，搭配芳香米饭。"
+    ],
+    "price": 595,
+    "portion": "350g",
+    "category": "creole",
+    "veg": true,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Cinematic Vegetarian Curry Platter.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 15,
+    "name": "Creamy Chicken Mushroom Fettuccine Feast",
+    "names": [
+      "Chicken mushroom fettuccine",
+      "चिकन मशरूम पास्ता",
+      "Fettuccine poulet champignons",
+      "Fettuccine con pollo y setas",
+      "Hähnchen-Pilz-Fettuccine",
+      "鸡肉蘑菇宽面"
+    ],
+    "descriptions": [
+      "Comforting pasta with a rich sauce and a fresh herb finish.",
+      "स्वादिष्ट सॉस और ताज़ी जड़ी-बूटियों वाला पास्ता।",
+      "Des pâtes gourmandes, une sauce riche et des herbes fraîches.",
+      "Pasta con una salsa rica y hierbas frescas.",
+      "Wohltuende Pasta mit kräftiger Sauce und frischen Kräutern.",
+      "浓郁酱汁意面，点缀新鲜香草。"
+    ],
+    "price": 630,
+    "portion": "350g",
+    "category": "pasta",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Creamy Chicken Mushroom Fettuccine Feast.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 16,
+    "name": "Creamy Garlic Mussels with Fries and Salad",
+    "names": [
+      "Garlic cream mussels",
+      "गार्लिक क्रीम मसल्स",
+      "Moules à la crème d’ail",
+      "Mejillones a la crema de ajo",
+      "Muscheln in Knoblauchcreme",
+      "蒜香奶油贻贝"
+    ],
+    "descriptions": [
+      "A generous plate, with vegetables and a delicious house accompaniment.",
+      "सब्ज़ियों और स्वादिष्ट साइड के साथ भरपूर भोजन।",
+      "Une assiette généreuse, légumes et accompagnement maison.",
+      "Un plato generoso con verduras y guarnición de la casa.",
+      "Ein großzügiger Teller mit Gemüse und Hausbeilage.",
+      "丰盛主菜搭配蔬菜与特色配菜。"
+    ],
+    "price": 665,
+    "portion": "350g",
+    "category": "mains",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Creamy Garlic Mussels with Fries and Salad.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 17,
+    "name": "Crispy Chicken Bites with Herb Garnish",
+    "names": [
+      "Crispy chicken bites",
+      "क्रिस्पी चिकन",
+      "Bouchées de poulet croustillantes",
+      "Bocados de pollo crujiente",
+      "Knusprige Hähnchenstücke",
+      "香脆鸡块"
+    ],
+    "descriptions": [
+      "A crisp, savoury start, served with a dipping sauce.",
+      "कुरकुरा और स्वादिष्ट, डिप के साथ परोसा जाता है।",
+      "Une entrée croustillante et savoureuse, avec sa sauce.",
+      "Un entrante crujiente y sabroso con salsa.",
+      "Knuspriger, herzhafter Auftakt mit Dip.",
+      "香脆鲜美的开胃菜，搭配蘸酱。"
+    ],
+    "price": 700,
+    "portion": "350g",
+    "category": "starters",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Crispy Chicken Bites with Herb Garnish.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 18,
+    "name": "Crispy Vegetable Spring Rolls with Sweet Chilli Dip",
+    "names": [
+      "Vegetable spring rolls",
+      "वेज स्प्रिंग रोल",
+      "Rouleaux de printemps aux légumes",
+      "Rollitos de verduras",
+      "Gemüse-Frühlingsrollen",
+      "蔬菜春卷"
+    ],
+    "descriptions": [
+      "A crisp, savoury start, served with a dipping sauce.",
+      "कुरकुरा और स्वादिष्ट, डिप के साथ परोसा जाता है।",
+      "Une entrée croustillante et savoureuse, avec sa sauce.",
+      "Un entrante crujiente y sabroso con salsa.",
+      "Knuspriger, herzhafter Auftakt mit Dip.",
+      "香脆鲜美的开胃菜，搭配蘸酱。"
+    ],
+    "price": 534,
+    "portion": "350g",
+    "category": "starters",
+    "veg": true,
+    "vegan": true,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Crispy Vegetable Spring Rolls with Sweet Chilli Dip.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 19,
+    "name": "Dramatic Prawn Curry Platter",
+    "names": [
+      "Prawn curry",
+      "झींगा करी",
+      "Curry de crevettes",
+      "Curry de gambas",
+      "Garnelencurry",
+      "大虾咖喱"
+    ],
+    "descriptions": [
+      "Slow-cooked island spices, served with fragrant rice.",
+      "धीमी आँच पर पके द्वीप के मसाले, चावल के साथ।",
+      "Épices des îles mijotées, servies avec du riz parfumé.",
+      "Especias isleñas a fuego lento con arroz aromático.",
+      "Langsam gegarte Inselgewürze mit duftendem Reis.",
+      "海岛香料慢炖，搭配芳香米饭。"
+    ],
+    "price": 569,
+    "portion": "350g",
+    "category": "creole",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Dramatic Prawn Curry Platter.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 20,
+    "name": "Dramatic Seafood Curry Plate",
+    "names": [
+      "Seafood curry",
+      "सीफूड करी",
+      "Curry de fruits de mer",
+      "Curry de mariscos",
+      "Meeresfrüchte-Curry",
+      "海鲜咖喱"
+    ],
+    "descriptions": [
+      "Slow-cooked island spices, served with fragrant rice.",
+      "धीमी आँच पर पके द्वीप के मसाले, चावल के साथ।",
+      "Épices des îles mijotées, servies avec du riz parfumé.",
+      "Especias isleñas a fuego lento con arroz aromático.",
+      "Langsam gegarte Inselgewürze mit duftendem Reis.",
+      "海岛香料慢炖，搭配芳香米饭。"
+    ],
+    "price": 604,
+    "portion": "350g",
+    "category": "creole",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Dramatic Seafood Curry Plate.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 21,
+    "name": "Golden Crispy Calamari with Aioli",
+    "names": [
+      "Crispy calamari",
+      "क्रिस्पी कैलामारी",
+      "Calamars croustillants",
+      "Calamares crujientes",
+      "Knusprige Calamari",
+      "香脆鱿鱼"
+    ],
+    "descriptions": [
+      "A crisp, savoury start, served with a dipping sauce.",
+      "कुरकुरा और स्वादिष्ट, डिप के साथ परोसा जाता है।",
+      "Une entrée croustillante et savoureuse, avec sa sauce.",
+      "Un entrante crujiente y sabroso con salsa.",
+      "Knuspriger, herzhafter Auftakt mit Dip.",
+      "香脆鲜美的开胃菜，搭配蘸酱。"
+    ],
+    "price": 639,
+    "portion": "350g",
+    "category": "starters",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Golden Crispy Calamari with Aioli.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 22,
+    "name": "Golden Seafood Gratin with Fresh Garnishes",
+    "names": [
+      "Golden seafood gratin",
+      "गोल्डन सीफूड ग्रैटिन",
+      "Gratin de fruits de mer doré",
+      "Gratinado dorado de mariscos",
+      "Goldenes Meeresfrüchte-Gratin",
+      "金黄海鲜焗烤"
+    ],
+    "descriptions": [
+      "A crisp, savoury start, served with a dipping sauce.",
+      "कुरकुरा और स्वादिष्ट, डिप के साथ परोसा जाता है।",
+      "Une entrée croustillante et savoureuse, avec sa sauce.",
+      "Un entrante crujiente y sabroso con salsa.",
+      "Knuspriger, herzhafter Auftakt mit Dip.",
+      "香脆鲜美的开胃菜，搭配蘸酱。"
+    ],
+    "price": 674,
+    "portion": "350g",
+    "category": "starters",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Golden Seafood Gratin with Fresh Garnishes.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 23,
+    "name": "Golden Shrimp Spring Rolls with Sweet Chilli Sauce",
+    "names": [
+      "Shrimp spring rolls",
+      "झींगा स्प्रिंग रोल",
+      "Rouleaux de printemps aux crevettes",
+      "Rollitos de gambas",
+      "Garnelen-Frühlingsrollen",
+      "鲜虾春卷"
+    ],
+    "descriptions": [
+      "A crisp, savoury start, served with a dipping sauce.",
+      "कुरकुरा और स्वादिष्ट, डिप के साथ परोसा जाता है।",
+      "Une entrée croustillante et savoureuse, avec sa sauce.",
+      "Un entrante crujiente y sabroso con salsa.",
+      "Knuspriger, herzhafter Auftakt mit Dip.",
+      "香脆鲜美的开胃菜，搭配蘸酱。"
+    ],
+    "price": 508,
+    "portion": "350g",
+    "category": "starters",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Golden Shrimp Spring Rolls with Sweet Chilli Sauce.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 24,
+    "name": "Gourmet Braised Lamb Shank Platter",
+    "names": [
+      "Braised lamb shank",
+      "ब्रेज़्ड लैम्ब शैंक",
+      "Souris d’agneau braisée",
+      "Jarrete de cordero estofado",
+      "Geschmorte Lammhaxe",
+      "慢炖羊膝"
+    ],
+    "descriptions": [
+      "A generous plate, with vegetables and a delicious house accompaniment.",
+      "सब्ज़ियों और स्वादिष्ट साइड के साथ भरपूर भोजन।",
+      "Une assiette généreuse, légumes et accompagnement maison.",
+      "Un plato generoso con verduras y guarnición de la casa.",
+      "Ein großzügiger Teller mit Gemüse und Hausbeilage.",
+      "丰盛主菜搭配蔬菜与特色配菜。"
+    ],
+    "price": 543,
+    "portion": "350g",
+    "category": "mains",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Gourmet Braised Lamb Shank Platter.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 25,
+    "name": "Gourmet Cheeseburger Feast",
+    "names": [
+      "Cheeseburger",
+      "चीज़बर्गर",
+      "Burger au fromage",
+      "Hamburguesa con queso",
+      "Cheeseburger",
+      "芝士汉堡"
+    ],
+    "descriptions": [
+      "A generous plate, with vegetables and a delicious house accompaniment.",
+      "सब्ज़ियों और स्वादिष्ट साइड के साथ भरपूर भोजन।",
+      "Une assiette généreuse, légumes et accompagnement maison.",
+      "Un plato generoso con verduras y guarnición de la casa.",
+      "Ein großzügiger Teller mit Gemüse und Hausbeilage.",
+      "丰盛主菜搭配蔬菜与特色配菜。"
+    ],
+    "price": 578,
+    "portion": "350g",
+    "category": "mains",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Gourmet Cheeseburger Feast.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 26,
+    "name": "Gourmet Chicken with Mushroom Cream Sauce",
+    "names": [
+      "Chicken in mushroom cream",
+      "मशरूम क्रीम चिकन",
+      "Poulet à la crème de champignons",
+      "Pollo a la crema de setas",
+      "Hähnchen in Pilzrahm",
+      "蘑菇奶油鸡肉"
+    ],
+    "descriptions": [
+      "A generous plate, with vegetables and a delicious house accompaniment.",
+      "सब्ज़ियों और स्वादिष्ट साइड के साथ भरपूर भोजन।",
+      "Une assiette généreuse, légumes et accompagnement maison.",
+      "Un plato generoso con verduras y guarnición de la casa.",
+      "Ein großzügiger Teller mit Gemüse und Hausbeilage.",
+      "丰盛主菜搭配蔬菜与特色配菜。"
+    ],
+    "price": 613,
+    "portion": "350g",
+    "category": "mains",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Gourmet Chicken with Mushroom Cream Sauce.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 27,
+    "name": "Gourmet Club Sandwich Platter",
+    "names": [
+      "Club sandwich",
+      "क्लब सैंडविच",
+      "Club sandwich",
+      "Sándwich club",
+      "Club-Sandwich",
+      "总汇三明治"
+    ],
+    "descriptions": [
+      "Toasted, golden and generously filled. Served with a side.",
+      "सुनहरा टोस्ट, भरपूर भरावन और साइड के साथ।",
+      "Doré et généreusement garni, avec un accompagnement.",
+      "Dorado y bien relleno, con guarnición.",
+      "Goldbraun und reichlich belegt, mit Beilage.",
+      "金黄烤制，馅料丰富，搭配配菜。"
+    ],
+    "price": 648,
+    "portion": "1 pc",
+    "category": "breads",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Gourmet Club Sandwich Platter.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 28,
+    "name": "Gourmet Crispy Seafood Platter",
+    "names": [
+      "Crispy seafood platter",
+      "क्रिस्पी सीफूड प्लेटर",
+      "Plateau de fruits de mer croustillants",
+      "Plato de mariscos crujientes",
+      "Knusprige Meeresfrüchteplatte",
+      "香脆海鲜拼盘"
+    ],
+    "descriptions": [
+      "A generous sharing platter with a selection of house favourites.",
+      "पसंदीदा व्यंजनों का भरपूर शेयरिंग प्लेटर।",
+      "Un généreux plateau à partager de spécialités maison.",
+      "Una tabla generosa para compartir con favoritos de la casa.",
+      "Eine großzügige Platte mit Hausspezialitäten zum Teilen.",
+      "丰盛分享拼盘，汇集餐厅特色。"
+    ],
+    "price": 683,
+    "portion": "350g",
+    "category": "combos",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Gourmet Crispy Seafood Platter.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 29,
+    "name": "Gourmet Golden Fries with Ketchup",
+    "names": [
+      "Golden fries",
+      "गोल्डन फ्राइज़",
+      "Frites dorées",
+      "Patatas fritas",
+      "Goldene Pommes",
+      "金黄薯条"
+    ],
+    "descriptions": [
+      "A crisp, savoury start, served with a dipping sauce.",
+      "कुरकुरा और स्वादिष्ट, डिप के साथ परोसा जाता है।",
+      "Une entrée croustillante et savoureuse, avec sa sauce.",
+      "Un entrante crujiente y sabroso con salsa.",
+      "Knuspriger, herzhafter Auftakt mit Dip.",
+      "香脆鲜美的开胃菜，搭配蘸酱。"
+    ],
+    "price": 517,
+    "portion": "350g",
+    "category": "starters",
+    "veg": true,
+    "vegan": true,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Gourmet Golden Fries with Ketchup.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 30,
+    "name": "Gourmet Grilled Club Sandwich Platter",
+    "names": [
+      "Grilled club sandwich",
+      "ग्रिल्ड क्लब सैंडविच",
+      "Club sandwich grillé",
+      "Sándwich club a la parrilla",
+      "Gegrilltes Club-Sandwich",
+      "烤总汇三明治"
+    ],
+    "descriptions": [
+      "Toasted, golden and generously filled. Served with a side.",
+      "सुनहरा टोस्ट, भरपूर भरावन और साइड के साथ।",
+      "Doré et généreusement garni, avec un accompagnement.",
+      "Dorado y bien relleno, con guarnición.",
+      "Goldbraun und reichlich belegt, mit Beilage.",
+      "金黄烤制，馅料丰富，搭配配菜。"
+    ],
+    "price": 552,
+    "portion": "1 pc",
+    "category": "breads",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Gourmet Grilled Club Sandwich Platter.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 31,
+    "name": "Gourmet Grilled Fish Burger Feast",
+    "names": [
+      "Grilled fish burger",
+      "ग्रिल्ड फिश बर्गर",
+      "Burger de poisson grillé",
+      "Hamburguesa de pescado",
+      "Gegrillter Fischburger",
+      "烤鱼汉堡"
+    ],
+    "descriptions": [
+      "Toasted, golden and generously filled. Served with a side.",
+      "सुनहरा टोस्ट, भरपूर भरावन और साइड के साथ।",
+      "Doré et généreusement garni, avec un accompagnement.",
+      "Dorado y bien relleno, con guarnición.",
+      "Goldbraun und reichlich belegt, mit Beilage.",
+      "金黄烤制，馅料丰富，搭配配菜。"
+    ],
+    "price": 587,
+    "portion": "1 pc",
+    "category": "breads",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Gourmet Grilled Fish Burger Feast.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 32,
+    "name": "Gourmet Grilled Vegetable Panini",
+    "names": [
+      "Grilled vegetable panini",
+      "वेज पनीनी",
+      "Panini aux légumes grillés",
+      "Panini de verduras",
+      "Gemüse-Panini",
+      "烤蔬菜帕尼尼"
+    ],
+    "descriptions": [
+      "Toasted, golden and generously filled. Served with a side.",
+      "सुनहरा टोस्ट, भरपूर भरावन और साइड के साथ।",
+      "Doré et généreusement garni, avec un accompagnement.",
+      "Dorado y bien relleno, con guarnición.",
+      "Goldbraun und reichlich belegt, mit Beilage.",
+      "金黄烤制，馅料丰富，搭配配菜。"
+    ],
+    "price": 622,
+    "portion": "1 pc",
+    "category": "breads",
+    "veg": true,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Gourmet Grilled Vegetable Panini.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 33,
+    "name": "Gourmet Herb-Crusted Roast Plate",
+    "names": [
+      "Herb-crusted roast",
+      "हर्ब रोस्ट",
+      "Rôti en croûte d’herbes",
+      "Asado con hierbas",
+      "Kräuterkrustenbraten",
+      "香草烤肉"
+    ],
+    "descriptions": [
+      "A generous plate, with vegetables and a delicious house accompaniment.",
+      "सब्ज़ियों और स्वादिष्ट साइड के साथ भरपूर भोजन।",
+      "Une assiette généreuse, légumes et accompagnement maison.",
+      "Un plato generoso con verduras y guarnición de la casa.",
+      "Ein großzügiger Teller mit Gemüse und Hausbeilage.",
+      "丰盛主菜搭配蔬菜与特色配菜。"
+    ],
+    "price": 657,
+    "portion": "350g",
+    "category": "mains",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Gourmet Herb-Crusted Roast Plate.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 34,
+    "name": "Gourmet Mixed Appetiser Platter",
+    "names": [
+      "Mixed appetiser platter",
+      "मिक्स स्टार्टर प्लेटर",
+      "Assortiment d’entrées",
+      "Surtido de aperitivos",
+      "Gemischte Vorspeisenplatte",
+      "前菜拼盘"
+    ],
+    "descriptions": [
+      "A generous sharing platter with a selection of house favourites.",
+      "पसंदीदा व्यंजनों का भरपूर शेयरिंग प्लेटर।",
+      "Un généreux plateau à partager de spécialités maison.",
+      "Una tabla generosa para compartir con favoritos de la casa.",
+      "Eine großzügige Platte mit Hausspezialitäten zum Teilen.",
+      "丰盛分享拼盘，汇集餐厅特色。"
+    ],
+    "price": 692,
+    "portion": "350g",
+    "category": "combos",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Gourmet Mixed Appetiser Platter.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 35,
+    "name": "Gourmet Ribeye with Mashed Potatoes and Vegetables",
+    "names": [
+      "Ribeye steak",
+      "रिबआई स्टेक",
+      "Entrecôte grillée",
+      "Entrecot",
+      "Ribeye-Steak",
+      "肉眼牛排"
+    ],
+    "descriptions": [
+      "A generous plate, with vegetables and a delicious house accompaniment.",
+      "सब्ज़ियों और स्वादिष्ट साइड के साथ भरपूर भोजन।",
+      "Une assiette généreuse, légumes et accompagnement maison.",
+      "Un plato generoso con verduras y guarnición de la casa.",
+      "Ein großzügiger Teller mit Gemüse und Hausbeilage.",
+      "丰盛主菜搭配蔬菜与特色配菜。"
+    ],
+    "price": 526,
+    "portion": "350g",
+    "category": "mains",
+    "veg": true,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Gourmet Ribeye with Mashed Potatoes and Vegetables.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 36,
+    "name": "Gourmet Seafood Lasagna Feast",
+    "names": [
+      "Seafood lasagna",
+      "सीफूड लज़ान्या",
+      "Lasagnes aux fruits de mer",
+      "Lasaña de mariscos",
+      "Meeresfrüchte-Lasagne",
+      "海鲜千层面"
+    ],
+    "descriptions": [
+      "Comforting pasta with a rich sauce and a fresh herb finish.",
+      "स्वादिष्ट सॉस और ताज़ी जड़ी-बूटियों वाला पास्ता।",
+      "Des pâtes gourmandes, une sauce riche et des herbes fraîches.",
+      "Pasta con una salsa rica y hierbas frescas.",
+      "Wohltuende Pasta mit kräftiger Sauce und frischen Kräutern.",
+      "浓郁酱汁意面，点缀新鲜香草。"
+    ],
+    "price": 561,
+    "portion": "350g",
+    "category": "pasta",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Gourmet Seafood Lasagna Feast.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 37,
+    "name": "Gourmet Seared Tuna with Fries and Salad",
+    "names": [
+      "Seared tuna",
+      "सीयर्ड टूना",
+      "Thon saisi",
+      "Atún sellado",
+      "Gebratener Thunfisch",
+      "香煎金枪鱼"
+    ],
+    "descriptions": [
+      "A generous plate, with vegetables and a delicious house accompaniment.",
+      "सब्ज़ियों और स्वादिष्ट साइड के साथ भरपूर भोजन।",
+      "Une assiette généreuse, légumes et accompagnement maison.",
+      "Un plato generoso con verduras y guarnición de la casa.",
+      "Ein großzügiger Teller mit Gemüse und Hausbeilage.",
+      "丰盛主菜搭配蔬菜与特色配菜。"
+    ],
+    "price": 596,
+    "portion": "350g",
+    "category": "mains",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Gourmet Seared Tuna with Fries and Salad.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 38,
+    "name": "Gourmet Vegetarian Club Sandwich Platter",
+    "names": [
+      "Vegetarian club sandwich",
+      "वेज क्लब सैंडविच",
+      "Club sandwich végétarien",
+      "Sándwich club vegetariano",
+      "Vegetarisches Club-Sandwich",
+      "素食总汇三明治"
+    ],
+    "descriptions": [
+      "Toasted, golden and generously filled. Served with a side.",
+      "सुनहरा टोस्ट, भरपूर भरावन और साइड के साथ।",
+      "Doré et généreusement garni, avec un accompagnement.",
+      "Dorado y bien relleno, con guarnición.",
+      "Goldbraun und reichlich belegt, mit Beilage.",
+      "金黄烤制，馅料丰富，搭配配菜。"
+    ],
+    "price": 631,
+    "portion": "1 pc",
+    "category": "breads",
+    "veg": true,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Gourmet Vegetarian Club Sandwich Platter.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 39,
+    "name": "Grilled Chicken Panini with Melted Cheese",
+    "names": [
+      "Chicken cheese panini",
+      "चिकन चीज़ पनीनी",
+      "Panini poulet fromage",
+      "Panini de pollo y queso",
+      "Hähnchen-Käse-Panini",
+      "鸡肉芝士帕尼尼"
+    ],
+    "descriptions": [
+      "Toasted, golden and generously filled. Served with a side.",
+      "सुनहरा टोस्ट, भरपूर भरावन और साइड के साथ।",
+      "Doré et généreusement garni, avec un accompagnement.",
+      "Dorado y bien relleno, con guarnición.",
+      "Goldbraun und reichlich belegt, mit Beilage.",
+      "金黄烤制，馅料丰富，搭配配菜。"
+    ],
+    "price": 666,
+    "portion": "1 pc",
+    "category": "breads",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Grilled Chicken Panini with Melted Cheese.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 40,
+    "name": "Grilled Fish with Herb Vegetables and Mash",
+    "names": [
+      "Grilled fish",
+      "ग्रिल्ड मछली",
+      "Poisson grillé",
+      "Pescado a la parrilla",
+      "Gegrillter Fisch",
+      "香烤鱼"
+    ],
+    "descriptions": [
+      "A generous plate, with vegetables and a delicious house accompaniment.",
+      "सब्ज़ियों और स्वादिष्ट साइड के साथ भरपूर भोजन।",
+      "Une assiette généreuse, légumes et accompagnement maison.",
+      "Un plato generoso con verduras y guarnición de la casa.",
+      "Ein großzügiger Teller mit Gemüse und Hausbeilage.",
+      "丰盛主菜搭配蔬菜与特色配菜。"
+    ],
+    "price": 500,
+    "portion": "350g",
+    "category": "mains",
+    "veg": true,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Grilled Fish with Herb Vegetables and Mash.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 41,
+    "name": "Grilled Prawns with Rustic Vegetables",
+    "names": [
+      "Grilled prawns",
+      "ग्रिल्ड झींगे",
+      "Crevettes grillées",
+      "Gambas a la parrilla",
+      "Gegrillte Garnelen",
+      "香烤大虾"
+    ],
+    "descriptions": [
+      "A generous plate, with vegetables and a delicious house accompaniment.",
+      "सब्ज़ियों और स्वादिष्ट साइड के साथ भरपूर भोजन।",
+      "Une assiette généreuse, légumes et accompagnement maison.",
+      "Un plato generoso con verduras y guarnición de la casa.",
+      "Ein großzügiger Teller mit Gemüse und Hausbeilage.",
+      "丰盛主菜搭配蔬菜与特色配菜。"
+    ],
+    "price": 535,
+    "portion": "350g",
+    "category": "mains",
+    "veg": true,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Grilled Prawns with Rustic Vegetables.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 42,
+    "name": "Grilled Smoked Salmon Panini Feast",
+    "names": [
+      "Smoked salmon panini",
+      "स्मोक्ड सैल्मन पनीनी",
+      "Panini au saumon fumé",
+      "Panini de salmón ahumado",
+      "Räucherlachs-Panini",
+      "烟熏三文鱼帕尼尼"
+    ],
+    "descriptions": [
+      "Toasted, golden and generously filled. Served with a side.",
+      "सुनहरा टोस्ट, भरपूर भरावन और साइड के साथ।",
+      "Doré et généreusement garni, avec un accompagnement.",
+      "Dorado y bien relleno, con guarnición.",
+      "Goldbraun und reichlich belegt, mit Beilage.",
+      "金黄烤制，馅料丰富，搭配配菜。"
+    ],
+    "price": 570,
+    "portion": "1 pc",
+    "category": "breads",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Grilled Smoked Salmon Panini Feast.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 43,
+    "name": "Moody Braised Octopus Platter",
+    "names": [
+      "Braised octopus",
+      "ब्रेज़्ड ऑक्टोपस",
+      "Poulpe braisé",
+      "Pulpo estofado",
+      "Geschmorter Oktopus",
+      "慢炖章鱼"
+    ],
+    "descriptions": [
+      "Slow-cooked island spices, served with fragrant rice.",
+      "धीमी आँच पर पके द्वीप के मसाले, चावल के साथ।",
+      "Épices des îles mijotées, servies avec du riz parfumé.",
+      "Especias isleñas a fuego lento con arroz aromático.",
+      "Langsam gegarte Inselgewürze mit duftendem Reis.",
+      "海岛香料慢炖，搭配芳香米饭。"
+    ],
+    "price": 605,
+    "portion": "350g",
+    "category": "creole",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Moody Braised Octopus Platter.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 44,
+    "name": "Moody Gourmet Prawn Platter",
+    "names": [
+      "Prawn platter",
+      "झींगा प्लेटर",
+      "Assiette de crevettes",
+      "Plato de gambas",
+      "Garnelenplatte",
+      "大虾拼盘"
+    ],
+    "descriptions": [
+      "Slow-cooked island spices, served with fragrant rice.",
+      "धीमी आँच पर पके द्वीप के मसाले, चावल के साथ।",
+      "Épices des îles mijotées, servies avec du riz parfumé.",
+      "Especias isleñas a fuego lento con arroz aromático.",
+      "Langsam gegarte Inselgewürze mit duftendem Reis.",
+      "海岛香料慢炖，搭配芳香米饭。"
+    ],
+    "price": 640,
+    "portion": "350g",
+    "category": "creole",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Moody Gourmet Prawn Platter.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 45,
+    "name": "Peppercorn Steak with Mashed Potatoes",
+    "names": [
+      "Peppercorn steak",
+      "पेपर स्टेक",
+      "Steak au poivre",
+      "Filete a la pimienta",
+      "Pfeffersteak",
+      "黑椒牛排"
+    ],
+    "descriptions": [
+      "A generous plate, with vegetables and a delicious house accompaniment.",
+      "सब्ज़ियों और स्वादिष्ट साइड के साथ भरपूर भोजन।",
+      "Une assiette généreuse, légumes et accompagnement maison.",
+      "Un plato generoso con verduras y guarnición de la casa.",
+      "Ein großzügiger Teller mit Gemüse und Hausbeilage.",
+      "丰盛主菜搭配蔬菜与特色配菜。"
+    ],
+    "price": 675,
+    "portion": "350g",
+    "category": "mains",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Peppercorn Steak with Mashed Potatoes.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 46,
+    "name": "Rustic Chicken Mushroom Lasagna Feast",
+    "names": [
+      "Chicken mushroom lasagna",
+      "चिकन मशरूम लज़ान्या",
+      "Lasagnes poulet champignons",
+      "Lasaña de pollo y setas",
+      "Hähnchen-Pilz-Lasagne",
+      "鸡肉蘑菇千层面"
+    ],
+    "descriptions": [
+      "Comforting pasta with a rich sauce and a fresh herb finish.",
+      "स्वादिष्ट सॉस और ताज़ी जड़ी-बूटियों वाला पास्ता।",
+      "Des pâtes gourmandes, une sauce riche et des herbes fraîches.",
+      "Pasta con una salsa rica y hierbas frescas.",
+      "Wohltuende Pasta mit kräftiger Sauce und frischen Kräutern.",
+      "浓郁酱汁意面，点缀新鲜香草。"
+    ],
+    "price": 509,
+    "portion": "350g",
+    "category": "pasta",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Rustic Chicken Mushroom Lasagna Feast.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 47,
+    "name": "Rustic Creamy Lamb Tagliatelle Still Life",
+    "names": [
+      "Creamy lamb tagliatelle",
+      "क्रीमी लैम्ब पास्ता",
+      "Tagliatelles crémeuses à l’agneau",
+      "Tagliatelle de cordero",
+      "Cremige Lamm-Tagliatelle",
+      "奶油羊肉宽面"
+    ],
+    "descriptions": [
+      "Comforting pasta with a rich sauce and a fresh herb finish.",
+      "स्वादिष्ट सॉस और ताज़ी जड़ी-बूटियों वाला पास्ता।",
+      "Des pâtes gourmandes, une sauce riche et des herbes fraîches.",
+      "Pasta con una salsa rica y hierbas frescas.",
+      "Wohltuende Pasta mit kräftiger Sauce und frischen Kräutern.",
+      "浓郁酱汁意面，点缀新鲜香草。"
+    ],
+    "price": 544,
+    "portion": "350g",
+    "category": "pasta",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Rustic Creamy Lamb Tagliatelle Still Life.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 48,
+    "name": "Rustic Hawaiian Pizza Feast",
+    "names": [
+      "Hawaiian pizza",
+      "हवाईयन पिज़्ज़ा",
+      "Pizza hawaïenne",
+      "Pizza hawaiana",
+      "Hawaii-Pizza",
+      "夏威夷披萨"
+    ],
+    "descriptions": [
+      "Toasted, golden and generously filled. Served with a side.",
+      "सुनहरा टोस्ट, भरपूर भरावन और साइड के साथ।",
+      "Doré et généreusement garni, avec un accompagnement.",
+      "Dorado y bien relleno, con guarnición.",
+      "Goldbraun und reichlich belegt, mit Beilage.",
+      "金黄烤制，馅料丰富，搭配配菜。"
+    ],
+    "price": 579,
+    "portion": "1 pc",
+    "category": "breads",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Rustic Hawaiian Pizza Feast.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 49,
+    "name": "Rustic Margherita Pizza Feast",
+    "names": [
+      "Margherita pizza",
+      "मार्गरीटा पिज़्ज़ा",
+      "Pizza margherita",
+      "Pizza margarita",
+      "Margherita-Pizza",
+      "玛格丽特披萨"
+    ],
+    "descriptions": [
+      "Toasted, golden and generously filled. Served with a side.",
+      "सुनहरा टोस्ट, भरपूर भरावन और साइड के साथ।",
+      "Doré et généreusement garni, avec un accompagnement.",
+      "Dorado y bien relleno, con guarnición.",
+      "Goldbraun und reichlich belegt, mit Beilage.",
+      "金黄烤制，馅料丰富，搭配配菜。"
+    ],
+    "price": 614,
+    "portion": "1 pc",
+    "category": "breads",
+    "veg": true,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Rustic Margherita Pizza Feast.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 50,
+    "name": "Rustic Seafood Pasta Feast",
+    "names": [
+      "Seafood pasta",
+      "सीफूड पास्ता",
+      "Pâtes aux fruits de mer",
+      "Pasta con mariscos",
+      "Meeresfrüchte-Pasta",
+      "海鲜意面"
+    ],
+    "descriptions": [
+      "Comforting pasta with a rich sauce and a fresh herb finish.",
+      "स्वादिष्ट सॉस और ताज़ी जड़ी-बूटियों वाला पास्ता।",
+      "Des pâtes gourmandes, une sauce riche et des herbes fraîches.",
+      "Pasta con una salsa rica y hierbas frescas.",
+      "Wohltuende Pasta mit kräftiger Sauce und frischen Kräutern.",
+      "浓郁酱汁意面，点缀新鲜香草。"
+    ],
+    "price": 649,
+    "portion": "350g",
+    "category": "pasta",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Rustic Seafood Pasta Feast.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 51,
+    "name": "Rustic Seafood Pizza Feast",
+    "names": [
+      "Seafood pizza",
+      "सीफूड पिज़्ज़ा",
+      "Pizza aux fruits de mer",
+      "Pizza de mariscos",
+      "Meeresfrüchte-Pizza",
+      "海鲜披萨"
+    ],
+    "descriptions": [
+      "Toasted, golden and generously filled. Served with a side.",
+      "सुनहरा टोस्ट, भरपूर भरावन और साइड के साथ।",
+      "Doré et généreusement garni, avec un accompagnement.",
+      "Dorado y bien relleno, con guarnición.",
+      "Goldbraun und reichlich belegt, mit Beilage.",
+      "金黄烤制，馅料丰富，搭配配菜。"
+    ],
+    "price": 684,
+    "portion": "1 pc",
+    "category": "breads",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Rustic Seafood Pizza Feast.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 52,
+    "name": "Rustic Spaghetti Flat Lay",
+    "names": [
+      "Spaghetti",
+      "स्पेगेटी",
+      "Spaghettis",
+      "Espaguetis",
+      "Spaghetti",
+      "意大利细面"
+    ],
+    "descriptions": [
+      "Comforting pasta with a rich sauce and a fresh herb finish.",
+      "स्वादिष्ट सॉस और ताज़ी जड़ी-बूटियों वाला पास्ता।",
+      "Des pâtes gourmandes, une sauce riche et des herbes fraîches.",
+      "Pasta con una salsa rica y hierbas frescas.",
+      "Wohltuende Pasta mit kräftiger Sauce und frischen Kräutern.",
+      "浓郁酱汁意面，点缀新鲜香草。"
+    ],
+    "price": 518,
+    "portion": "350g",
+    "category": "pasta",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Rustic Spaghetti Flat Lay.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 53,
+    "name": "Rustic Vegetable Spaghetti Flat Lay",
+    "names": [
+      "Vegetable spaghetti",
+      "वेज स्पेगेटी",
+      "Spaghettis aux légumes",
+      "Espaguetis con verduras",
+      "Gemüsespaghetti",
+      "蔬菜意面"
+    ],
+    "descriptions": [
+      "Comforting pasta with a rich sauce and a fresh herb finish.",
+      "स्वादिष्ट सॉस और ताज़ी जड़ी-बूटियों वाला पास्ता।",
+      "Des pâtes gourmandes, une sauce riche et des herbes fraîches.",
+      "Pasta con una salsa rica y hierbas frescas.",
+      "Wohltuende Pasta mit kräftiger Sauce und frischen Kräutern.",
+      "浓郁酱汁意面，点缀新鲜香草。"
+    ],
+    "price": 553,
+    "portion": "350g",
+    "category": "pasta",
+    "veg": true,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Rustic Vegetable Spaghetti Flat Lay.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 54,
+    "name": "Steaming Fish Curry Feast",
+    "names": [
+      "Fish curry",
+      "फिश करी",
+      "Curry de poisson",
+      "Curry de pescado",
+      "Fischcurry",
+      "鱼咖喱"
+    ],
+    "descriptions": [
+      "Slow-cooked island spices, served with fragrant rice.",
+      "धीमी आँच पर पके द्वीप के मसाले, चावल के साथ।",
+      "Épices des îles mijotées, servies avec du riz parfumé.",
+      "Especias isleñas a fuego lento con arroz aromático.",
+      "Langsam gegarte Inselgewürze mit duftendem Reis.",
+      "海岛香料慢炖，搭配芳香米饭。"
+    ],
+    "price": 588,
+    "portion": "350g",
+    "category": "creole",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Steaming Fish Curry Feast.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 55,
+    "name": "Steaming Gourmet Fried Chicken Burger Feast",
+    "names": [
+      "Crispy chicken burger",
+      "क्रिस्पी चिकन बर्गर",
+      "Burger de poulet croustillant",
+      "Hamburguesa de pollo crujiente",
+      "Knuspriger Hähnchenburger",
+      "香脆鸡肉汉堡"
+    ],
+    "descriptions": [
+      "Toasted, golden and generously filled. Served with a side.",
+      "सुनहरा टोस्ट, भरपूर भरावन और साइड के साथ।",
+      "Doré et généreusement garni, avec un accompagnement.",
+      "Dorado y bien relleno, con guarnición.",
+      "Goldbraun und reichlich belegt, mit Beilage.",
+      "金黄烤制，馅料丰富，搭配配菜。"
+    ],
+    "price": 623,
+    "portion": "1 pc",
+    "category": "breads",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Steaming Gourmet Fried Chicken Burger Feast.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 56,
+    "name": "Steaming Rustic Paneer Curry Feast",
+    "names": [
+      "Paneer curry",
+      "पनीर करी",
+      "Curry de paneer",
+      "Curry de paneer",
+      "Paneer-Curry",
+      "印度奶酪咖喱"
+    ],
+    "descriptions": [
+      "Slow-cooked island spices, served with fragrant rice.",
+      "धीमी आँच पर पके द्वीप के मसाले, चावल के साथ।",
+      "Épices des îles mijotées, servies avec du riz parfumé.",
+      "Especias isleñas a fuego lento con arroz aromático.",
+      "Langsam gegarte Inselgewürze mit duftendem Reis.",
+      "海岛香料慢炖，搭配芳香米饭。"
+    ],
+    "price": 658,
+    "portion": "350g",
+    "category": "creole",
+    "veg": true,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Steaming Rustic Paneer Curry Feast.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  },
+  {
+    "id": 57,
+    "name": "Steaming Terracotta Butter Chicken Feast",
+    "names": [
+      "Butter chicken",
+      "बटर चिकन",
+      "Poulet au beurre",
+      "Pollo a la mantequilla",
+      "Butterhähnchen",
+      "黄油鸡"
+    ],
+    "descriptions": [
+      "A generous plate, with vegetables and a delicious house accompaniment.",
+      "सब्ज़ियों और स्वादिष्ट साइड के साथ भरपूर भोजन।",
+      "Une assiette généreuse, légumes et accompagnement maison.",
+      "Un plato generoso con verduras y guarnición de la casa.",
+      "Ein großzügiger Teller mit Gemüse und Hausbeilage.",
+      "丰盛主菜搭配蔬菜与特色配菜。"
+    ],
+    "price": 693,
+    "portion": "350g",
+    "category": "mains",
+    "veg": false,
+    "vegan": false,
+    "noAllium": false,
+    "model": null,
+    "photos": [
+      "Steaming Terracotta Butter Chicken Feast.webp"
+    ],
+    "signature": false,
+    "alcohol": false
+  }
+]

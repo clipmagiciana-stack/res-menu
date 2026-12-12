@@ -1,4 +1,4 @@
-import {extras} from './extra-data';
+import {extras} from './extra-data.js';
 export const languages=['English','हिन्दी','Français','Español','Deutsch','中文'];
 const rows=[
 ['Gâteau Piment','starters',120,'6 pcs',1,1,0,'Split-pea fritters with fresh herbs and a chilli kick.','मसालेदार मटर के पकौड़े','Beignets de pois épicés','Buñuelos de guisantes','Würzige Erbsenbällchen','香辣豌豆丸'],
@@ -33,7 +33,7 @@ const values=[
 ['菜单','关闭','搜索菜品','筛选','素食','荤食','无洋葱 / 大蒜','筛选与排序','价格从低到高','价格从高到低','纯素','饮食限制','清除全部','应用','添加','展开','收起','放到桌面上','拖动旋转 · 双指缩放','加入订单','过敏原','点餐前请向服务员确认过敏原。','件已添加','继续','您的订单','添加烹饪要求（选填）','菜品小计','税费（示例15%）','合计','向服务员展示订单','请向服务员展示此页面。订单尚未发送。','订单为空','所有菜品','海岛的滋味。','新鲜风味，毛里求斯灵魂。发现美味。','海岛招牌','前菜','主菜','甜点','饮品','偏好','排序','语言','切换主题','数量','AR需要兼容手机和安全连接。您仍可查看3D。','正在加载3D模型…','模型加载失败，请重试。','示例菜单 · 价格、分量和饮食信息需餐厅确认。','含酒精','菜品照片','浏览菜单','为您的餐桌准备','移除','没有符合条件的菜品。']
 ];
 export const translations=values.map(v=>Object.fromEntries(keys.map((k,i)=>[k,v[i]])));
-export const asset=(name)=>'/assets/'+encodeURIComponent(name.replace(/\.png$/,'.webp'));
+export const asset=(name)=>'./'+encodeURIComponent(name.replace(/\.png$/,'.webp'));
 
 // Prototype pricing and the additional supplied single-photo dishes.
 dishes.forEach((d,i)=>{d.price=[525,570,650,625,690,670,510,550,500,535,520,700][i]});

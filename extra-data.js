@@ -1,4 +1,4 @@
-import extraFiles from './extras.json';
+import extraFiles from './extras.json' with {type:'json'};
 const names=`Grilled lobster|ग्रिल्ड लॉबस्टर|Homard grillé|Langosta a la parrilla|Gegrillter Hummer|烤龙虾
 Golden curry|गोल्डन करी|Curry doré|Curry dorado|Goldenes Curry|金黄咖喱
 Vegetable curry|सब्ज़ी करी|Curry de légumes|Curry de verduras|Gemüsecurry|蔬菜咖喱
